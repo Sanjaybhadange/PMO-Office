@@ -1,0 +1,6 @@
+PMO Project Plan
+
+1. Objective: Track and manage PMO assets centrally.
+2. Phase 1: Collect project documents.
+3. Phase 2: Review and update the inventory.
+4. Phase 3: Share updates with the global team.
